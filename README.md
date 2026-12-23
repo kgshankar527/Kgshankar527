@@ -3,9 +3,9 @@
 
 # 👋 नमस्ते, मैं हूँ Gauri Shankar Katara
 
-### Web Developer · Attendance & Payroll Tools · Practical Web Apps & APK
+### Android & Web Developer · Attendance & Payroll Tools · Practical Apps & APK
 
-मैं उपयोगी, तेज़ और सरल web apps व mobile-ready solutions बनाता हूँ — attendance/payroll tools से लेकर interactive browser apps और games तक।
+मैं उपयोगी, तेज़ और सरल **Android Apps (Kotlin & Jetpack Compose)**, web apps और mobile-ready solutions बनाता हूँ — attendance/payroll tools से लेकर interactive browser apps और games तक।
 
 <p>
   <a href="https://github.com/kgshankar527">
@@ -25,34 +25,36 @@
 
 ## 👨‍💻 मेरे बारे में (About Me)
 
-- 🔭 **वर्तमान फोकस:** प्रोफेशनल **Attendance Card (Web App & APK)** और रोज़मर्रा के काम को आसान बनाने वाले practical web tools बनाना।
-- 💼 **मुख्य कार्यक्षेत्र:** कर्मचारी Attendance & Monthly Payroll Systems, Responsive UI, Browser Tools और Interactive Games।
-- 🛠️ **टेक्नोलॉजी:** HTML5, CSS3, JavaScript, Offline-ready Web Apps और GitHub Pages Deployment।
+- 🔭 **वर्तमान फोकस:** प्रोफेशनल **Attendance Card (Android APK / Play Store AAB & Web App)** और रोज़मर्रा के काम को आसान बनाने वाले practical tools बनाना।
+- 💼 **मुख्य कार्यक्षेत्र:** कर्मचारी Attendance & Monthly Payroll Systems, Responsive UI, Native Android Apps और Interactive Browser Tools।
+- 🛠️ **टेक्नोलॉजी:** Kotlin, Jetpack Compose, Material 3, Firebase, HTML5, CSS3, JavaScript, Offline-ready Apps और GitHub Pages / Actions।
 - 🌱 **लक्ष्य:** Clean UI, fast performance और वास्तविक समस्याओं का सरल डिजिटल समाधान।
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📱 1. Professional Attendance Card (Web App & APK) — `Alone-time-`
+### 📱 1. Attendance Card — Android App (Kotlin & Jetpack Compose) — `Alone-time-`
 
-दैनिक उपस्थिति (Attendance) और कार्ड प्रबंधन के लिए बनाया गया एक आधुनिक और प्रोफेशनल **Attendance Card** प्रोजेक्ट, जो Web App के साथ-साथ Android APK अनुभव के लिए तैयार किया गया है।
+छोटे व्यवसायों, फ़ैक्ट्रियों और टीम मैनेजर्स के लिए बनाया गया आधुनिक **Digital Attendance Card & Salary Manager** Android ऐप। इसमें सुंदर **Dashboard** (मासिक कैलेंडर, आज की तारीख हरे सर्कल में, लाइव डोनट चार्ट व नेट पेरोल), **1–31 Attendance Card** (`P / A / ½`, OT Hrs, Advance ₹ व सिग्नेचर), **All Report** (Cards व Table व्यू), **Google Sign-In / Offline Mode**, **Firebase Cloud Sync**, **Google Drive Auto Backup**, **App Lock (PIN / Fingerprint)**, **PDF Export** और **WhatsApp Photo Share** शामिल हैं।
 
 <p>
-  <a href="https://kgshankar527.github.io/Alone-time-/">
-    <img src="https://img.shields.io/badge/🌐_Live_Demo-Open_App-00C853?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo" />
+  <a href="https://ais-pre-g32eay24bxp24uwdepz4gt-1042779978004.asia-southeast1.run.app">
+    <img src="https://img.shields.io/badge/▶_Live_App_Demo-Open_App-E11D48?style=for-the-badge&logo=android&logoColor=white" alt="Live App Demo" />
+  </a>
+  <a href="https://github.com/kgshankar527/Alone-time-/releases/latest">
+    <img src="https://img.shields.io/badge/⬇️_Download_APK-Latest_Release-16A34A?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest Release APK" />
   </a>
   <a href="https://github.com/kgshankar527/Alone-time-">
     <img src="https://img.shields.io/badge/💻_Source_Code-Alone--time---181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
   </a>
-  <img src="https://img.shields.io/badge/Android-APK_Ready-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android APK" />
 </p>
 
-- ✨ **मुख्य विशेषताएँ:** Clean & Professional Attendance Card UI, Mobile-Friendly Design, Fast Performance
+- ✨ **मुख्य विशेषताएँ:** Live Dashboard & Calendar, Multi-Worker Management, Auto Salary Calculation, Cards/Table Monthly Report, Offline + Cloud Sync, Drive Auto Backup, PIN/Biometric App Lock, PDF & WhatsApp Export
 
 ---
 
-### 📋 2. VP Attendance Card & Salary Sheet
+### 📋 2. VP Attendance Card & Salary Sheet (Web App)
 
 कर्मचारियों की दैनिक उपस्थिति, overtime, advance और मासिक वेतन का हिसाब रखने वाला offline-ready web app। इसमें multi-worker management, salary report, print/PDF तथा JSON backup और restore शामिल हैं।
 
@@ -122,11 +124,15 @@ JavaScript से बनाया गया classic Tic-Tac-Toe browser game। 
 
 <div align="center">
 
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Android](https://img.shields.io/badge/Android_APK_%26_AAB-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Android](https://img.shields.io/badge/Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
